@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · AXE Black Box</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<h1>Privacy Policy</h1>
+<p class="sub">AXE Black Box &middot; Effective 13 December 2026</p>
+
+<p>This policy explains how AXE Black Box (“the app”) accesses, uses, stores and shares Google user data. The app is a private backup utility. Its operator runs it on their own computer, with their own Google account.</p>
+
+<h2>Google user data the app accesses</h2>
+<p>The app requests only the <code>https://www.googleapis.com/auth/drive.file</code> scope. Through it, the app accesses:</p>
+<ul>
+<li>files and folders in Google Drive that the app itself created, namely its encrypted backup archives and their index files;</li>
+<li>information about those files: names, sizes, checksums and modification times;</li>
+<li>the Drive account's storage figures (total, used and free space), used only to warn the operator when space is running low.</li>
+</ul>
+<p>The app cannot see or open any other file in Google Drive. It does not access Gmail, contacts, calendar, profile details or any other Google service.</p>
+
+<h2>How the app uses this data</h2>
+<p>The app uses Google user data only to provide its backup function:</p>
+<ul>
+<li>uploading new encrypted archives;</li>
+<li>listing archives and checking their checksums;</li>
+<li>downloading an archive to test that it can be restored;</li>
+<li>deleting archives once they pass the retention period;</li>
+<li>checking free storage space.</li>
+</ul>
+<p>Backup contents are encrypted on the operator's computer before they are uploaded, so Google Drive holds only encrypted data.</p>
+
+<h2>Storage</h2>
+<p>The OAuth access and refresh tokens are kept only on the operator's computer, in rclone's local configuration. They are sent to nobody except Google. The app has no server of its own, and no Google user data is copied to any other service.</p>
+
+<h2>Sharing</h2>
+<p>The app does not sell, rent, share or transfer Google user data to anyone. It does not use Google user data for advertising, analytics, profiling or credit decisions, or to train artificial intelligence or machine learning models. No person other than the operator has access to it.</p>
+<p>The app's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+<h2>Retention and deletion</h2>
+<p>Old archives are deleted automatically on a rolling retention schedule. Access can be removed at any time:</p>
+<ul>
+<li>revoke the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>;</li>
+<li>delete the app's files from Google Drive;</li>
+<li>delete the local rclone configuration, which removes the stored tokens.</li>
+</ul>
+
+<h2>This website</h2>
+<p>This site is static and hosted on GitHub Pages. It sets no cookies and runs no analytics or tracking scripts. GitHub may log visitor information such as IP addresses, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy, open an issue in the <a href="https://github.com/VSG-repo/axe-black-box-site/issues">site repository</a>.</p>
+
+<footer>AXE Black Box &middot; <a href="./">Home</a> &middot; <a href="terms.html">Terms of Use</a></footer>
+</body>
+</html>

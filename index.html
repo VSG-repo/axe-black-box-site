@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AXE Black Box</title>
+<meta name="description" content="AXE Black Box is a private, single-operator encrypted backup utility that stores its own encrypted archives in the operator's Google Drive.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<h1>AXE Black Box</h1>
+<p class="sub">A private, encrypted backup utility for a single operator.</p>
+
+<h2>What it does</h2>
+<p>AXE Black Box is a command-line backup tool that its operator runs on their own computer. On a schedule it:</p>
+<ul>
+<li>packages selected local working files into an archive;</li>
+<li>encrypts the archive on the device with OpenPGP public-key encryption, before anything leaves the computer;</li>
+<li>uploads the encrypted archive to the operator's own Google Drive and confirms the upload by checksum;</li>
+<li>downloads the newest archive from time to time to check that it can still be restored;</li>
+<li>deletes its own older archives once they pass the retention period.</li>
+</ul>
+
+<h2>How it uses Google</h2>
+<p>AXE Black Box signs in through Google OAuth using the open-source <a href="https://rclone.org/">rclone</a> client. It requests one scope:</p>
+<p><code>https://www.googleapis.com/auth/drive.file</code></p>
+<p>With this scope the app can only reach files and folders that it created itself. It cannot see, read or change any other file in the Google Drive. Google receives only encrypted data and can't read the contents of the backups.</p>
+
+<h2>Who it is for</h2>
+<p>AXE Black Box is not a public service. There is no sign-up, no hosted server and no customer account. Its operator uses it only with their own Google account.</p>
+
+<h2>Policies</h2>
+<ul>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Use</a></li>
+</ul>
+
+<footer>AXE Black Box &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></footer>
+</body>
+</html>
